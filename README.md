@@ -1,1 +1,4 @@
-# Portofolio-UTS
+index.html
+style.css
+images/
+   foto.jpg
